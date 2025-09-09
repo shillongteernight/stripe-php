@@ -77,7 +77,7 @@ class CadenceService extends \Stripe\Service\AbstractService
      * Update a Billing Cadence object.
      *
      * @param string $id
-     * @param null|array{include?: string[], metadata?: array<string, null|string>, payer?: array{billing_profile?: string}, settings?: array{bill?: null|array{id: string, version?: null|string}, collection?: null|array{id: string, version?: null|string}}} $params
+     * @param null|array{include?: string[], metadata?: array<string, null|string>, payer?: array{billing_profile?: string}, settings?: array{bill?: array{id: string, version?: string}, collection?: array{id: string, version?: string}}} $params
      * @param null|RequestOptionsArray|\Stripe\Util\RequestOptions $opts
      *
      * @return \Stripe\V2\Billing\Cadence

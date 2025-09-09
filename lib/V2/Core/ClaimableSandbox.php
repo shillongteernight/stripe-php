@@ -15,7 +15,7 @@ namespace Stripe\V2\Core;
  *
  * @property string $id Unique identifier for the Claimable sandbox.
  * @property string $object String representing the object's type. Objects of the same type share the same value of the object field.
- * @property (object{mcp: null|string, publishable: string, secret: string}&\Stripe\StripeObject) $api_keys Keys that can be used to set up an integration for this sandbox and operate on the account.
+ * @property (object{mcp?: string, publishable: string, secret: string}&\Stripe\StripeObject) $api_keys Keys that can be used to set up an integration for this sandbox and operate on the account.
  * @property string $claim_url URL for user to claim sandbox into their existing Stripe account.
  * @property int $created When the sandbox is created.
  * @property bool $livemode Has the value <code>true</code> if the object exists in live mode or the value <code>false</code> if the object exists in test mode.
