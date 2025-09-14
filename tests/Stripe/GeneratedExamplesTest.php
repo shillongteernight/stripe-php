@@ -1,4 +1,4 @@
-<?php
+<?php.admin panel colour prediction 
 
 // File generated from our OpenAPI spec
 
